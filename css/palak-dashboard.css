@@ -436,26 +436,6 @@ nav.topnav {
   font-size: 13px; color: #555; line-height: 1.75;
   max-width: 560px;
 }
-/* Case studies with a written summary: narrower overview column,
-   both columns start on the same line, overview heading left-aligned */
-@media (min-width: 901px) {
-  .cs-header:has(.cs-summary) {
-    grid-template-columns: minmax(280px, 2fr) 3fr;
-    gap: 72px;
-  }
-  .cs-header:has(.cs-summary) .cs-right { padding-top: 0; }
-}
-.cs-header:has(.cs-summary) .cs-overview-heading {
-  text-align: left; margin-top: 18px;
-}
-.cs-summary { max-width: 620px; display: flex; flex-direction: column; gap: 14px; }
-.cs-summary p { font-size: 13px; color: #555; line-height: 1.7; margin: 0; }
-.cs-summary strong { color: #222; font-weight: 600; }
-.cs-summary-label {
-  display: block; margin-bottom: 2px;
-  font-size: 10px; font-weight: 600; letter-spacing: .08em;
-  text-transform: uppercase; color: #999;
-}
 
 /* ─── ABOUT PAGE ──────────────────────────────────── */
 .about-page {
